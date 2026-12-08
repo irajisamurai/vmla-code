@@ -6,10 +6,6 @@
 **Kaname Yokoyama, Norimichi Ukita**
 Toyota Technological Institute, Nagoya, Japan
 
-<p align="center">
-  <img src="assets/teaser.png" width="90%" alt="Conventional methods align motion and text with paired annotations; VMLA aligns motion to a frozen video-language model using only motion-video pairs.">
-</p>
-
 ## Overview
 
 **VMLA** (Video-mediated Motion–Language Alignment) learns motion–language embeddings **without any paired motion–text annotations**.
